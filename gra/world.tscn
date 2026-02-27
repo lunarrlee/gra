@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cgqebf74iotlv"]
+
+[sub_resource type="TileSet" id="TileSet_gv5m4"]
+
+[node name="world" type="Node2D" unique_id=1401468892]
+position = Vector2(0, 1)
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1914413169]
+tile_set = SubResource("TileSet_gv5m4")
+format = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=180679845]
